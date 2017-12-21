@@ -1,0 +1,2 @@
+Welcome to the Byedows wiki!
+This is a little batch file made for my friend Demonic. This will make your computer delete an important file and shutdown your computer. It will say no file to boot up when you try to turn the computer back on.
